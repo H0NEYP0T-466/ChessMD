@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ChessMD — Browse and analyze chess games">
+</p>
+
 # Chess Database Viewer
 
 A Qt-based chess game and database viewer. This application allows users to browse, manage, and analyze chess games stored in `.pgn` files, offering features such as filtering, opening analysis, variation tracking, engine analysis, and game review.
