@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">ChessMD</title><desc id="d">A hand-drawn black chess knight stands on a warm ivory chessboard, a study of game analysis.</desc>
-<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f5eddb"/><stop offset="1" stop-color="#dfc5a1"/></linearGradient><linearGradient id="knight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#807c68"/><stop offset=".33" stop-color="#484b42"/><stop offset=".72" stop-color="#202c28"/><stop offset="1" stop-color="#536052"/></linearGradient><pattern id="board" width="88" height="88" patternUnits="userSpaceOnUse"><rect width="88" height="88" fill="#c9ad83"/><path d="M0 0h44v44H0ZM44 44h44v44H44Z" fill="#627362"/></pattern><clipPath id="c"><rect width="1200" height="300" rx="12"/></clipPath></defs>
-<rect width="1200" height="300" rx="12" fill="url(#bg)"/>
-<g clip-path="url(#c)">
-<path d="M604 254L877 137 1210 228 937 343Z" fill="#534b3a" opacity=".7"/>
-<g transform="matrix(1,-.432,1,.432,604,244)"><rect width="273" height="333" fill="url(#board)" stroke="#544b3a" stroke-width="5"/></g>
-<ellipse cx="925" cy="253" rx="117" ry="20" fill="#16251e" opacity=".4"/>
-<g transform="translate(900 144)">
-<path d="M-76 89Q-84 73 -66 65L-49 60Q-66 39 -52 18Q-33 -7 -39 -32L-72 -17 -92 -33 -82 -55 -56 -65 -39 -96 -38 -121 -8 -100 19 -92Q48 -66 47 -20Q44 11 73 60L90 73 86 89Z" fill="url(#knight)" stroke="#25332b" stroke-width="3"/>
-<path d="M-35 -88Q8 -107 25 -60T21 18Q14 40 53 59M-68 -56l-8 9 11 4M-36 -56l11 -9 13 10-11 8Z" fill="none" stroke="#aab18b" stroke-width="2.5" stroke-linecap="round"/>
-<circle cx="-23" cy="-57" r="3.8" fill="#d8c897"/>
-<path d="M-38 -79Q-7 -89 8 -62M-37 -25Q-40 0 -51 17" fill="none" stroke="#c2c7a7" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
-<path d="M-75 66Q3 80 80 66L87 79Q1 95 -81 79Z" fill="#73816d" stroke="#344238" stroke-width="2"/>
-<ellipse cx="3" cy="91" rx="92" ry="15" fill="#304138" stroke="#26332c" stroke-width="3"/>
-<path d="M-71 91Q3 105 75 91" stroke="#98a48a" stroke-width="2" fill="none"/>
-</g></g>
-<text x="70" y="169" fill="#263a32" font-family="Georgia,serif" font-size="102" font-weight="bold" letter-spacing="-5">ChessMD</text>
-<text x="76" y="219" fill="#43594d" font-family="Arial,sans-serif" font-size="29">Study the game.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">ChessMD</title>
+  <desc id="d">A PGN variation tree after e4 e5 Nf3 Nc6 branches to the Spanish, Italian and Scotch openings.</desc>
+  <path fill="#f4e9cf" d="M0 0h1200v300H0z"/>
+  <g fill="#422919">
+    <text x="49" y="153" font-family="Georgia, serif" font-weight="bold" font-size="106" letter-spacing="-5">ChessMD</text>
+    <text x="56" y="208" font-family="Arial, sans-serif" font-size="33">Chess Database Viewer</text>
+  </g>
+  <path stroke="#886443" fill="none" stroke-width="5" d="M768 150h60q25 0 25-25V75q0-22 22-22h40M830 150h85M830 150q23 0 23 24v50q0 23 22 23h40"/>
+  <rect x="564" y="92" width="220" height="116" rx="8" fill="#422919"/>
+  <path fill="#dfcba3" d="M908 19h236v68H908zM908 213h236v68H908z"/>
+  <path fill="#913b28" d="M908 116h236v68H908z"/>
+  <g font-size="28" font-family="monospace" text-anchor="middle" fill="#422919">
+    <text x="674" y="139" fill="#fff4dd">1. e4 e5</text>
+    <text x="674" y="181" fill="#fff4dd">2. Nf3 Nc6</text>
+    <text x="1026" y="63">3. Bb5</text>
+    <text x="1026" y="160" fill="#fff4dd">3. Bc4</text>
+    <text x="1026" y="257">3. d4</text>
+  </g>
 </svg>
