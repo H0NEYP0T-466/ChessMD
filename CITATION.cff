@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this fork when using its changes and credit the upstream project at https://github.com/ChessMD/ChessMD.
+title: ChessMD (H0NEYP0T-466 fork)
+authors:
+- name: ChessMD contributors
+  website: https://github.com/ChessMD/ChessMD
+repository-code: https://github.com/H0NEYP0T-466/ChessMD
+type: software
+license: AGPL-3.0
